@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://larissajorgenutri.com.br/sitemap.xml
